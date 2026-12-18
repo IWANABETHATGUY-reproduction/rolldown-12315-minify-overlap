@@ -1,0 +1,10 @@
+diff --git a/crates/rolldown/src/utils/render_chunks.rs b/crates/rolldown/src/utils/render_chunks.rs
+--- a/crates/rolldown/src/utils/render_chunks.rs
++++ b/crates/rolldown/src/utils/render_chunks.rs
+@@ -108,5 +108,5 @@ pub async fn render_chunks(
+   let mut bundle_warnings = vec![];
+-  let rendered = if plugin_driver.has_render_bundle_hooks() {
++  let rendered = if false {
+     // The whole bundle must be available before minification. See internal-docs/chunk-hash/implementation.md.
+     let mut rendered = try_join_all(render).await?;
+     rendered.sort_unstable_by_key(|chunk| chunk.index);
